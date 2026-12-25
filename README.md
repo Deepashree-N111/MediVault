@@ -1,4 +1,4 @@
-# MediVault – Decentralized Healthcare Record Management System
+# MediVault â€“ Decentralized Healthcare Record Management System
 
 MediVault is a secure medical record management application that combines blockchain technology, IPFS and Artificial Intelligence to support decentralized healthcare record storage and controlled access.
 
@@ -44,7 +44,7 @@ MediVault is a secure medical record management application that combines blockc
 
 ### 1. Clone the repository
 
-    git clone YOUR_GITHUB_REPOSITORY_URL
+    git clone https://github.com/Deepashree-N111/MediVault.git
     cd MediVault
 
 ### 2. Install Python dependencies
