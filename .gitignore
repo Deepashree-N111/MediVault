@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Database and medical records
+*.db
+*.sqlite
+*.sqlite3
+patient_record.txt
+prescription_*.jpeg
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Blockchain generated files
+blockchain/node_modules/
+blockchain/artifacts/
+blockchain/cache/
+blockchain/ignition/deployments/
+
+# System files
+.DS_Store
+Thumbs.db
